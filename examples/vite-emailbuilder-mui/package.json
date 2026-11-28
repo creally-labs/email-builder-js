@@ -18,7 +18,7 @@
     "@creally-labs/block-html": "0.0.4-creally.1",
     "@creally-labs/block-image": "0.0.6-creally.2",
     "@creally-labs/block-spacer": "0.0.4-creally.1",
-    "@creally-labs/block-text": "0.0.8-creally.5",
+    "@creally-labs/block-text": "0.0.8-creally.6",
     "@creally-labs/document-core": "0.0.7-creally.1",
     "@creally-labs/email-builder": "0.0.10-creally.2",
     "@emotion/react": "^11.11.3",
@@ -44,6 +44,6 @@
     "eslint-plugin-react-refresh": "^0.5.7",
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "typescript": "^5.2.2",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   }
 }
